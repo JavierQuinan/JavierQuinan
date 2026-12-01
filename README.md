@@ -217,3 +217,10 @@ Mi criterio para estas colaboraciones es el mismo que aplico en proyectos propio
 [Portfolio](https://portfolio-five-gilt-51.vercel.app) · [LinkedIn](https://www.linkedin.com/in/francisco-quinteros-583132152) · [GitHub](https://github.com/JavierQuinan)
 
 </div>
+
+
+## Open-source sponsorship and funded engineering
+
+Support my independent open-source work through [GitHub Sponsors](https://github.com/sponsors/JavierQuinan). Current public initiatives include [AI Dev Team Marketplace](https://github.com/JavierQuinan/ai-dev-team-marketplace), [AI Dev Team Core](https://github.com/JavierQuinan/ai-dev-team-core) and [ERP Sentinel](https://github.com/JavierQuinan/erp-sentinel).
+
+I welcome funded development, security improvements and repository maintenance through asynchronous written collaboration. Dedicated services require a separate written agreement.
