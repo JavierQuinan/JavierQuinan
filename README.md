@@ -1,18 +1,20 @@
-<div align="center">
-
 # Francisco Quinteros
 
-### Software Engineer & Lawyer · Enterprise Technology · SAP · Full Stack
+**Software Engineer & Lawyer | Full Stack · Application Security · SAP**
 
-**SAP ECC · IS-U / Utilities · Work Management · MM · ABAP · Full Stack · Regulated Systems**
+I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. My work includes authentication hardening, tenant isolation and regression testing. My legal background informs how I design software for regulated workflows.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-five-gilt-51.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-quinteros-583132152)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:javierquiandra@gmail.com)
+[Portfolio](https://portfolio-five-gilt-51.vercel.app/) · [Application Security](https://portfolio-five-gilt-51.vercel.app/seguridad) · [LinkedIn](https://www.linkedin.com/in/francisco-quinteros-583132152) · [Email](mailto:javierquiandra@gmail.com) · [Español](#español)
 
-</div>
+## Selected evidence
 
----
+| Area | Work you can review |
+|---|---|
+| **Application Security** | [Motorix security case studies](https://portfolio-five-gilt-51.vercel.app/seguridad) · Password-reset log redaction, production dependency audit gates and a shared NestJS/Multer upload policy. The cases name the regression suites and distinguish local checks from CI results. |
+| **Open Source** | [OWASP Agent Memory Guard #124](https://github.com/OWASP/www-project-agent-memory-guard/pull/124) · hardened a trust boundary in AI agent memory. [OpsiMate #933](https://github.com/OpsiMate/OpsiMate/pull/933) · consolidated role definitions in the shared TypeScript contract. Both changes were merged upstream. |
+| **Enterprise SaaS** | [KOVI](showcases/kovi/README.md) · electronic invoicing and asynchronous workflows. [Motorix](showcases/motorix/README.md) · workshop management SaaS. [FITBA / GYMORA](showcases/fitba/README.md) · web and mobile fitness platform. |
+| **Developer Tooling** | [AI Dev Team Marketplace](https://github.com/JavierQuinan/ai-dev-team-marketplace) · Claude Code plugins, reusable engineering workflows, testing and security review. |
+| **SAP** | [SAP engineering evidence](showcases/sap-engineering-evidence/README.md) · enterprise experience in IS-U / Work Management and MM, plus ABAP diagnostics. Completed S/4HANA training (240 h) and ABAP Cloud hands-on training (200 h). |
 
 ## Profile
 
@@ -34,17 +36,6 @@ My legal background adds value when software involves **regulated workflows, pri
 
 > I prefer verifiable engineering evidence over inflated claims: source code, tests, CI, architecture, sanitized operational guides, completed credentials and explicit technical boundaries.
 
-## Verified engineering highlights
-
-| Signal | Reviewable evidence |
-|---|---|
-| Enterprise SAP | Enterprise-verified **IS-U / Work Management and MM**, sanitized troubleshooting/operational guides, ABAP diagnostics and supporting CRM/SD functional context. |
-| SAP training & hands-on | **S/4HANA 240h** across MM/PP/SD/FI/PM; **ABAP Cloud 200h**; historical hands-on labs, DDIC/tooling practice and public normalized evidence. |
-| Enterprise SaaS | Sanitized engineering case studies for **KOVI**, **Motorix / TecnoAuto**, **FITBA / GYMORA** and a legal-workflow platform, covering multi-tenancy, RBAC/RLS-aware design, async processing and operational boundaries. |
-| Public engineering | Versioned **AI Dev Team Marketplace**, **GenDiff CLI**, Angular/full-stack evidence, React realtime work, Playwright-backed frontend evidence and native Android/Kotlin code with CI. |
-| Quality & delivery | GitHub Actions, Jest, Supertest, Playwright, linting, static validation, build gates, security review and evidence-first readiness documentation. |
-| Regulated systems | Traceability, tenant isolation, electronic-invoicing workflows, privacy-aware design and compliance-sensitive product decisions informed by software engineering + law. |
-
 ## Open-source collaboration
 
 I contribute focused fixes and documentation improvements to external open-source projects. The entries below are limited to **merged, verifiable upstream work**.
@@ -57,21 +48,6 @@ I contribute focused fixes and documentation improvements to external open-sourc
 | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | [PR #159 — document the published detector npm install/import path](https://github.com/conorbronsdon/avoid-ai-writing/pull/159) | **Merged** · documentation aligned with the package's published CommonJS entry point and CI-reviewed repository behavior |
 
 These contributions show the workflow I use in external repositories: reproduce a bounded problem, respect maintainer scope, make the smallest defensible change, add or preserve verification evidence, respond to review, and keep attribution/history clear.
-
-## Core stack
-
-| Area | Technologies / capabilities |
-|---|---|
-| Enterprise SAP | SAP IS-U / Utilities · Work Management · SAP MM · technical diagnostics · supporting CRM/SD functional context |
-| SAP training / modern track | S/4HANA MM/PP/SD/FI/PM training · ABAP · ABAP Cloud hands-on · DDIC · abapGit · ATC · ABAP Cleaner · Clean Core/RAP documentation-grounded study |
-| Frontend | Angular · React · TypeScript · JavaScript · Next.js · Tailwind CSS |
-| Backend | NestJS · Node.js · Express · REST APIs · JWT · WebSockets |
-| Data | PostgreSQL · Supabase · TypeORM · MySQL · MongoDB |
-| Mobile | **Kotlin · Native Android** · React Native · Expo · Ionic · Firebase |
-| Architecture | Multi-tenant SaaS · RBAC · background workers · event-driven workflows |
-| Async / Infrastructure | Redis · BullMQ · Docker · nginx · S3/MinIO-compatible storage |
-| Quality | Playwright · Jest · Supertest · GitHub Actions · linting · automated validation |
-| Regulated technology | Privacy-aware design · traceability · digital evidence awareness · compliance-sensitive rules |
 
 ## Selected engineering work
 
@@ -166,6 +142,21 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 
 `SAP IS-U` `Utilities` `Work Management` `SAP MM` `ABAP` `ABAP Cloud training` `S/4HANA training` `Debugging` `TypeScript` `Regulated Systems`
 
+## Core stack
+
+| Area | Technologies / capabilities |
+|---|---|
+| Enterprise SAP | SAP IS-U / Utilities · Work Management · SAP MM · technical diagnostics · supporting CRM/SD functional context |
+| SAP training / modern track | S/4HANA MM/PP/SD/FI/PM training · ABAP · ABAP Cloud hands-on · DDIC · abapGit · ATC · ABAP Cleaner · Clean Core/RAP documentation-grounded study |
+| Frontend | Angular · React · TypeScript · JavaScript · Next.js · Tailwind CSS |
+| Backend | NestJS · Node.js · Express · REST APIs · JWT · WebSockets |
+| Data | PostgreSQL · Supabase · TypeORM · MySQL · MongoDB |
+| Mobile | **Kotlin · Native Android** · React Native · Expo · Ionic · Firebase |
+| Architecture | Multi-tenant SaaS · RBAC · background workers · event-driven workflows |
+| Async / Infrastructure | Redis · BullMQ · Docker · nginx · S3/MinIO-compatible storage |
+| Quality | Playwright · Jest · Supertest · GitHub Actions · linting · automated validation |
+| Regulated technology | Privacy-aware design · traceability · digital evidence awareness · compliance-sensitive rules |
+
 ## Training & Credentials
 
 - [General credentials index](docs/CREDENTIALS.md) — SAP training, Odoo and other relevant technical credentials.
@@ -194,7 +185,9 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 
 ## Español
 
-Soy **Ingeniero en Software y Abogado**, con un perfil híbrido orientado a **tecnología empresarial, SAP, desarrollo Full Stack y sistemas regulados**.
+[Casos de seguridad de aplicaciones](https://portfolio-five-gilt-51.vercel.app/seguridad) · [Contribuciones open source](https://portfolio-five-gilt-51.vercel.app/open-source)
+
+Soy **Ingeniero en Software y Abogado**, con un perfil híbrido orientado a **desarrollo Full Stack, seguridad de aplicaciones, SAP y sistemas regulados**.
 
 Mi experiencia SAP profesional se concentra principalmente en **SAP IS-U / Utilities, Work Management y MM**, con soporte funcional/técnico, troubleshooting, validación de datos, pruebas QA, documentación y diagnóstico técnico. Mantengo CRM/SD como contexto funcional complementario en flujos enterprise específicos, sin presentarme como especialista CRM.
 
