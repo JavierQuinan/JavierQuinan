@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 326" role="img" aria-labelledby="title desc">
   <title id="title">Francisco Quinteros — Quinan Dev</title>
-  <desc id="desc">Terminal-inspired profile for a software engineer and lawyer focused on Full Stack, application security and SAP.</desc>
+  <desc id="desc">Terminal-inspired profile for a software engineer and lawyer focused on Full Stack, SAP consulting, cybersecurity and artificial intelligence.</desc>
   <defs>
     <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#101e30"/>
@@ -20,11 +20,12 @@
     <text x="75" y="36" fill="#c2d4e5" font-size="16">quinan.dev</text>
     <text x="32" y="108" fill="#80efd7" font-size="20">$ whoami</text>
     <rect class="cursor" x="154" y="91" width="9" height="19" rx="1" fill="#80efd7"/>
-    <text x="30" y="171" fill="#f4f8ff" font-size="55" font-family="system-ui, sans-serif" font-weight="750">Francisco Quinteros</text>
-    <text x="34" y="214" fill="#b9cde0" font-size="23">Software Engineer &amp; Lawyer</text>
+    <text x="420" y="171" text-anchor="middle" fill="#f4f8ff" font-size="55" font-family="system-ui, sans-serif" font-weight="750">Francisco Quinteros</text>
+    <text x="420" y="214" text-anchor="middle" fill="#b9cde0" font-size="23">Software Engineer &amp; Lawyer</text>
     <path d="M34 246h772" stroke="#30475d"/>
-    <text x="34" y="292" fill="#91b9ff" font-size="22">Full Stack</text>
-    <text x="247" y="292" fill="#80efd7" font-size="22">Application Security</text>
-    <text x="626" y="292" fill="#d5b9ff" font-size="22">SAP IS-U / MM</text>
+    <text x="120" y="292" text-anchor="middle" fill="#91b9ff" font-size="23">Full Stack</text>
+    <text x="324" y="292" text-anchor="middle" fill="#d5b9ff" font-size="23">Consultor SAP</text>
+    <text x="554" y="292" text-anchor="middle" fill="#80efd7" font-size="23">Ciberseguridad</text>
+    <text x="748" y="292" text-anchor="middle" fill="#ffd691" font-size="23">IA</text>
   </g>
 </svg>
