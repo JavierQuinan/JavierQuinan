@@ -72,7 +72,7 @@ My legal background adds value when software involves **regulated workflows, pri
 
 > I prefer verifiable engineering evidence over inflated claims: source code, tests, CI, architecture, sanitized operational guides, completed credentials and explicit technical boundaries.
 
-## Open-source collaboration
+<a name="open-source-collaboration"></a>
 
 [![Open-source collaboration](assets/profile-section-open-source.svg)](https://portfolio-five-gilt-51.vercel.app/open-source)
 
@@ -87,7 +87,7 @@ I contribute focused fixes and documentation improvements to external open-sourc
 
 These contributions show the workflow I use in external repositories: reproduce a bounded problem, respect maintainer scope, make the smallest defensible change, add or preserve verification evidence, respond to review, and keep attribution/history clear.
 
-## Selected engineering work
+<a name="selected-engineering-work"></a>
 
 [![Selected engineering work](assets/profile-section-engineering.svg)](https://portfolio-five-gilt-51.vercel.app/#trabajo)
 
@@ -129,7 +129,7 @@ Repository classification, public-security rules and the audited pin recommendat
 | :--- | :--- |
 | **[FITBA / GYMORA — Web + Mobile Fitness Platform](showcases/fitba/README.md)**<br>Private fitness ecosystem with a Next.js administrative surface and a native Expo/React Native client. The public case study documents the shared Supabase architecture, RLS-aware design, GPS/mobile capabilities and consent/compliance workflows without exposing member or health data.<br><br>`Next.js 16` `React 19` `Expo 54` `React Native 0.81` `Supabase` `PostgreSQL` `RLS` `Mobile` | **[Legal Workflow Automation Platform](showcases/legaltech/README.md)**<br>Private legal-workflow software project. The public case study documents React/Express/MongoDB architecture, legal domain routes, document-processing tooling and the current AI layer with a strict distinction between implemented workflow software and simulated/prototype AI capabilities. It is presented as a project at the intersection of software and law, not as a claim of a separate LegalTech specialization.<br><br>`React` `Express` `MongoDB` `Documents` `OCR/PDF tooling` `AI prototype` `Security hardening` |
 
-## SAP & enterprise systems
+<a name="sap--enterprise-systems"></a>
 
 [![SAP & enterprise systems](assets/profile-section-sap.svg)](showcases/sap-engineering-evidence/README.md)
 
@@ -273,7 +273,7 @@ Mi criterio para estas colaboraciones es el mismo que aplico en proyectos propio
 </p>
 
 
-## Open-source sponsorship and funded engineering
+<a name="open-source-sponsorship-and-funded-engineering"></a>
 
 [![Fund open-source engineering](assets/profile-section-sponsors.svg)](https://github.com/sponsors/JavierQuinan)
 
