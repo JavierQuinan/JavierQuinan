@@ -20,6 +20,28 @@ I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. 
   <a href="#sap--enterprise-systems"><img alt="SAP evidence" src="https://img.shields.io/badge/SAP%20Evidence-074C87?style=for-the-badge&amp;logo=sap&amp;logoColor=white"></a>
 </p>
 
+## Featured work
+
+| [![Motorix — Application Security](assets/featured-motorix.svg)](https://portfolio-five-gilt-51.vercel.app/seguridad) | [![KOVI — Enterprise SaaS](assets/featured-kovi.svg)](showcases/kovi/README.md) | [![AI Dev Team Marketplace](assets/featured-marketplace.svg)](https://github.com/JavierQuinan/ai-dev-team-marketplace) |
+| :--- | :--- | :--- |
+| **Hardened authentication and HTTP inputs.** Removed sensitive password-reset material from logs and centralized the multipart policy. The case studies document the regression suites and CI evidence. | **Built an electronic invoicing SaaS.** The case study covers tenant isolation, asynchronous processing and SRI-oriented workflows, with architecture and validation notes. | **Built reusable AI-assisted engineering workflows.** Specialized roles use repository evidence to plan changes, review implementation and report validation. |
+
+<details>
+<summary><strong>Marketplace demo · from request to release review</strong></summary>
+
+**Illustrative walkthrough:** add CSV export to an existing multi-tenant reports module.
+
+| Stage | What the workflow produces |
+|---|---|
+| Discover | An inventory of the existing reports query, authorization boundaries and test setup. |
+| Plan and implement | A scoped task packet that reuses the tenant-filtered query and adds CSV serialization. |
+| Test and review | A checklist for valid exports, CSV escaping, authorization, tenant isolation and existing report behavior. |
+| Release review | A readiness decision grounded in checks that actually ran, with pending checks called out. |
+
+[Read the full walkthrough and its expected evidence](https://github.com/JavierQuinan/ai-dev-team-marketplace/blob/main/docs/showcase/end-to-end-workflow.md).
+
+</details>
+
 ## Selected evidence
 
 | Area | Work you can review |
@@ -77,6 +99,9 @@ Command-line tool for comparing JSON/YAML configuration files with multiple outp
 
 ### Additional public engineering evidence
 
+<details>
+<summary>Browse supporting repositories</summary>
+
 | Repository | Evidence | Portfolio role |
 |---|---|---|
 | [Billing & Inventory](https://github.com/JavierQuinan/Listas) | Angular 18 · PHP MVC · SQLite/PDO · auth hardening · deterministic DB bootstrap · smoke tests · CI | Angular/full-stack supporting evidence |
@@ -87,6 +112,8 @@ Command-line tool for comparing JSON/YAML configuration files with multiple outp
 | [Page Loader](https://github.com/JavierQuinan/fullstack-javascript-project-138) | Node.js CLI · Axios · Cheerio · concurrency · Jest | CLI/HTTP processing supporting evidence |
 
 Repository classification, public-security rules and the audited pin recommendation are documented in [Portfolio Governance](docs/PORTFOLIO_GOVERNANCE.md) and the [September 2026 Public Portfolio Audit](docs/PUBLIC_PORTFOLIO_AUDIT_2026-09.md).
+
+</details>
 
 ## Sanitized private-product case studies
 
@@ -129,12 +156,17 @@ These areas are retained because real sanitized enterprise evidence exists, but 
 
 ### Completed S/4HANA and ABAP Cloud training
 
+<details>
+<summary>View SAP training details</summary>
+
 - **Especialización Internacional en SAP S/4 HANA desde cero — 240 academic hours**: MM 20/20, PP 16/20, SD 18/20, FI 18/20, PM 18/20; final average **18/20**;
 - **Logali ABAP Cloud — 200 hours**: 80h ABAP Core, 100h Data Dictionary/DDIC and 20h abapGit/ATC/ABAP Cleaner/authorizations;
 - Course 1 historical ABAP Cloud evidence: 16 units accounted for, 10 personal hands-on labs, 10 public source files and 20 sanitized owned ADT screenshots;
 - Course 3 tooling: four normalized public practice sources with explicit training provenance.
 
 Training evidence is deliberately not upgraded into productive S/4HANA, BTP, CPI, RAP or ABAP Cloud client-project experience.
+
+</details>
 
 ### [SAP Engineering Evidence — ECC, IS-U, MM & ABAP](showcases/sap-engineering-evidence/README.md)
 
@@ -178,9 +210,14 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 
 ## Training & Credentials
 
+<details>
+<summary>View credential records</summary>
+
 - [General credentials index](docs/CREDENTIALS.md) — SAP training, Odoo and other relevant technical credentials.
 - [SAP training & credentials](showcases/sap-engineering-evidence/00-profile/TRAINING_AND_CREDENTIALS.md) — S/4HANA module record, ABAP Cloud track and claim boundaries.
 - [Odoo 18 Functional Certificate](docs/CREDENTIALS.md#odoo) — Odoo Inc. Certificate of Achievement.
+
+</details>
 
 ## Engineering principles
 
