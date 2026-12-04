@@ -74,6 +74,8 @@ My legal background adds value when software involves **regulated workflows, pri
 
 ## Open-source collaboration
 
+[![Open-source collaboration](assets/profile-section-open-source.svg)](https://portfolio-five-gilt-51.vercel.app/open-source)
+
 I contribute focused fixes and documentation improvements to external open-source projects. The entries below are limited to **merged, verifiable upstream work**.
 
 | Project | Contribution | Result |
@@ -86,6 +88,8 @@ I contribute focused fixes and documentation improvements to external open-sourc
 These contributions show the workflow I use in external repositories: reproduce a bounded problem, respect maintainer scope, make the smallest defensible change, add or preserve verification evidence, respond to review, and keep attribution/history clear.
 
 ## Selected engineering work
+
+[![Selected engineering work](assets/profile-section-engineering.svg)](https://portfolio-five-gilt-51.vercel.app/#trabajo)
 
 ### [AI Dev Team Marketplace](https://github.com/JavierQuinan/ai-dev-team-marketplace)
 Open-source, versioned **Claude Code plugin marketplace** that packages reusable software-engineering skills and specialized agents for architecture, implementation, debugging, QA, security review, code review and release preparation.
@@ -126,6 +130,8 @@ Repository classification, public-security rules and the audited pin recommendat
 | **[FITBA / GYMORA — Web + Mobile Fitness Platform](showcases/fitba/README.md)**<br>Private fitness ecosystem with a Next.js administrative surface and a native Expo/React Native client. The public case study documents the shared Supabase architecture, RLS-aware design, GPS/mobile capabilities and consent/compliance workflows without exposing member or health data.<br><br>`Next.js 16` `React 19` `Expo 54` `React Native 0.81` `Supabase` `PostgreSQL` `RLS` `Mobile` | **[Legal Workflow Automation Platform](showcases/legaltech/README.md)**<br>Private legal-workflow software project. The public case study documents React/Express/MongoDB architecture, legal domain routes, document-processing tooling and the current AI layer with a strict distinction between implemented workflow software and simulated/prototype AI capabilities. It is presented as a project at the intersection of software and law, not as a claim of a separate LegalTech specialization.<br><br>`React` `Express` `MongoDB` `Documents` `OCR/PDF tooling` `AI prototype` `Security hardening` |
 
 ## SAP & enterprise systems
+
+[![SAP & enterprise systems](assets/profile-section-sap.svg)](showcases/sap-engineering-evidence/README.md)
 
 My SAP profile separates **enterprise operational experience**, **supporting functional context**, **reviewable source**, **completed training**, **historical hands-on practice**, **documentation-grounded study** and **explicitly non-live examples**.
 
@@ -209,6 +215,9 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 
 ## Engineering principles
 
+<details>
+<summary>View engineering principles</summary>
+
 - Evidence before claims
 - Security-conscious and least-privilege design
 - Clear separation between public showcase code and private commercial code
@@ -217,7 +226,12 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 - Documentation that explains architecture, trade-offs and actual current status
 - Training, hands-on practice, non-live examples and productive experience are never silently conflated
 
+</details>
+
 ## Public evidence index
+
+<details>
+<summary>Browse the complete evidence index</summary>
 
 1. [KOVI SaaS Showcase](showcases/kovi/README.md)
 2. [Motorix ERP / SaaS Showcase](showcases/motorix/README.md)
@@ -226,6 +240,8 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 5. [SAP Engineering Evidence — ECC, IS-U, MM & ABAP](showcases/sap-engineering-evidence/README.md)
 6. [Billing & Inventory — Angular + PHP](https://github.com/JavierQuinan/Listas)
 7. [Parking Android — Kotlin](https://github.com/JavierQuinan/parqueadero_android)
+
+</details>
 
 ## Español
 
@@ -258,6 +274,8 @@ Mi criterio para estas colaboraciones es el mismo que aplico en proyectos propio
 
 
 ## Open-source sponsorship and funded engineering
+
+[![Fund open-source engineering](assets/profile-section-sponsors.svg)](https://github.com/sponsors/JavierQuinan)
 
 Support my independent open-source work through [GitHub Sponsors](https://github.com/sponsors/JavierQuinan). Current public initiatives include [AI Dev Team Marketplace](https://github.com/JavierQuinan/ai-dev-team-marketplace), [AI Dev Team Core](https://github.com/JavierQuinan/ai-dev-team-core) and [ERP Sentinel](https://github.com/JavierQuinan/erp-sentinel).
 
