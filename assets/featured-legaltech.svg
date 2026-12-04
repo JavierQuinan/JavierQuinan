@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 124" role="img" aria-labelledby="title">
+  <title id="title">Legal Workflow · DOCUMENT AUTOMATION</title>
+  <rect x="1" y="1" width="318" height="122" rx="15" fill="#0c1b30" stroke="#214568" stroke-width="2"/>
+  <path d="M20 20v20" stroke="#c7c1ff" stroke-width="3" stroke-linecap="round"/>
+  <text x="30" y="34" font-family="monospace" font-size="12" fill="#c7c1ff">DOCUMENT AUTOMATION</text>
+  <text x="20" y="73" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#f2f7ff">Legal Workflow</text>
+  <text x="20" y="102" font-family="monospace" font-size="13" fill="#aec7e2">React · Express · MongoDB</text>
+</svg>
