@@ -1,5 +1,3 @@
-<h1 align="center">Francisco Quinteros</h1>
-
 [![Francisco Quinteros — Full Stack, Consultor SAP, Ciberseguridad e IA](assets/quinan-profile.svg?v=3)](https://portfolio-five-gilt-51.vercel.app/)
 
 <p align="center"><strong>Software Engineer &amp; Lawyer · SAP Consultant | Full Stack · Cybersecurity · AI</strong></p>
