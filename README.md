@@ -1,10 +1,10 @@
-# Francisco Quinteros
+<h1 align="center">Francisco Quinteros</h1>
 
-[![Francisco Quinteros — Full Stack, Application Security and SAP](assets/quinan-profile.svg)](https://portfolio-five-gilt-51.vercel.app/)
+[![Francisco Quinteros — Full Stack, Consultor SAP, Ciberseguridad e IA](assets/quinan-profile.svg?v=2)](https://portfolio-five-gilt-51.vercel.app/)
 
-**Software Engineer & Lawyer | Full Stack · Application Security · SAP**
+**Software Engineer & Lawyer · SAP Consultant | Full Stack · Cybersecurity · AI**
 
-I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. My work includes authentication hardening, tenant isolation and regression testing. My legal background informs how I design software for regulated workflows.
+I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. My work includes authentication hardening, tenant isolation and regression testing. My SAP work focuses on IS-U, Work Management and MM. I also build AI-assisted engineering tooling through AI Dev Team Marketplace. My legal background informs how I design software for regulated workflows.
 
 [Portfolio](https://portfolio-five-gilt-51.vercel.app/) · [Application Security](https://portfolio-five-gilt-51.vercel.app/seguridad) · [LinkedIn](https://www.linkedin.com/in/francisco-quinteros-583132152) · [Email](mailto:javierquiandra@gmail.com) · [Español](#español)
 
@@ -17,7 +17,7 @@ I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. 
 | **Application Security** | [Motorix security case studies](https://portfolio-five-gilt-51.vercel.app/seguridad) · Password-reset log redaction, production dependency audit gates and a shared NestJS/Multer upload policy. The cases name the regression suites and distinguish local checks from CI results. |
 | **Open Source** | [OWASP Agent Memory Guard #124](https://github.com/OWASP/www-project-agent-memory-guard/pull/124) · hardened a trust boundary in AI agent memory. [OpsiMate #933](https://github.com/OpsiMate/OpsiMate/pull/933) · consolidated role definitions in the shared TypeScript contract. Both changes were merged upstream. |
 | **Enterprise SaaS** | [KOVI](showcases/kovi/README.md) · electronic invoicing and asynchronous workflows. [Motorix](showcases/motorix/README.md) · workshop management SaaS. [FITBA / GYMORA](showcases/fitba/README.md) · web and mobile fitness platform. |
-| **Developer Tooling** | [AI Dev Team Marketplace](https://github.com/JavierQuinan/ai-dev-team-marketplace) · Claude Code plugins, reusable engineering workflows, testing and security review. |
+| **AI & Developer Tooling** | [AI Dev Team Marketplace](https://github.com/JavierQuinan/ai-dev-team-marketplace) · Claude Code plugins, reusable engineering workflows, testing and security review. |
 | **SAP** | [SAP engineering evidence](showcases/sap-engineering-evidence/README.md) · enterprise experience in IS-U / Work Management and MM, plus ABAP diagnostics. Completed S/4HANA training (240 h) and ABAP Cloud hands-on training (200 h). |
 
 ## Profile
@@ -196,7 +196,7 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 
 [Casos de seguridad de aplicaciones](https://portfolio-five-gilt-51.vercel.app/seguridad) · [Contribuciones open source](https://portfolio-five-gilt-51.vercel.app/open-source)
 
-Soy **Ingeniero en Software y Abogado**, con un perfil híbrido orientado a **desarrollo Full Stack, seguridad de aplicaciones, SAP y sistemas regulados**.
+Soy **Ingeniero en Software, Abogado y Consultor SAP**, con un perfil híbrido orientado a **desarrollo Full Stack, ciberseguridad, IA aplicada y sistemas regulados**.
 
 Mi experiencia SAP profesional se concentra principalmente en **SAP IS-U / Utilities, Work Management y MM**, con soporte funcional/técnico, troubleshooting, validación de datos, pruebas QA, documentación y diagnóstico técnico. Mantengo CRM/SD como contexto funcional complementario en flujos enterprise específicos, sin presentarme como especialista CRM.
 
