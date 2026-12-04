@@ -119,13 +119,36 @@ Repository classification, public-security rules and the audited pin recommendat
 
 ## Sanitized private-product case studies
 
-| [![KOVI — Electronic Invoicing Platform](assets/featured-kovi.svg)](showcases/kovi/README.md) | [![Motorix / TecnoAuto — Workshop Management SaaS](assets/featured-motorix.svg?v=2)](showcases/motorix/README.md) |
-| :--- | :--- |
-| **[KOVI — Electronic Invoicing Platform](showcases/kovi/README.md)**<br>Private SaaS product focused on Ecuadorian electronic invoicing workflows, asynchronous processing and SRI-oriented integrations. The public case study documents architecture, tenant isolation, certificate handling, fiscal validation and recorded quality evidence without publishing commercial source code or fiscal secrets.<br><br>`Angular` `NestJS` `PostgreSQL` `Redis` `BullMQ` `SOAP` `XML/XSD` `AES-256-GCM` `Multi-tenant SaaS` | **[Motorix / TecnoAuto — Workshop Management SaaS](showcases/motorix/README.md)**<br>Private automotive SaaS/ERP. The public case study documents Angular/NestJS architecture, tenant and branch boundaries, granular RBAC, SaaS entitlements, asynchronous workloads, migrations and security-audit maturity.<br><br>`Angular 21` `NestJS 11` `TypeORM` `PostgreSQL` `BullMQ` `Redis` `Multi-tenant SaaS` `RBAC` |
-
-| [![FITBA / GYMORA — Web + Mobile Fitness Platform](assets/featured-fitba.svg)](showcases/fitba/README.md) | [![Legal Workflow Automation Platform](assets/featured-legaltech.svg)](showcases/legaltech/README.md) |
-| :--- | :--- |
-| **[FITBA / GYMORA — Web + Mobile Fitness Platform](showcases/fitba/README.md)**<br>Private fitness ecosystem with a Next.js administrative surface and a native Expo/React Native client. The public case study documents the shared Supabase architecture, RLS-aware design, GPS/mobile capabilities and consent/compliance workflows without exposing member or health data.<br><br>`Next.js 16` `React 19` `Expo 54` `React Native 0.81` `Supabase` `PostgreSQL` `RLS` `Mobile` | **[Legal Workflow Automation Platform](showcases/legaltech/README.md)**<br>Private legal-workflow software project. The public case study documents React/Express/MongoDB architecture, legal domain routes, document-processing tooling and the current AI layer with a strict distinction between implemented workflow software and simulated/prototype AI capabilities. It is presented as a project at the intersection of software and law, not as a claim of a separate LegalTech specialization.<br><br>`React` `Express` `MongoDB` `Documents` `OCR/PDF tooling` `AI prototype` `Security hardening` |
+<table width="100%">
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="showcases/kovi/README.md"><img src="assets/featured-kovi.svg" alt="KOVI" width="320" height="124"></a><br>
+      <strong>KOVI</strong><br>
+      Electronic invoicing SaaS with tenant isolation, asynchronous jobs and SRI integration.<br>
+      <sub>Angular · NestJS · PostgreSQL · BullMQ</sub>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="showcases/motorix/README.md"><img src="assets/featured-motorix.svg?v=2" alt="Motorix / TecnoAuto" width="320" height="124"></a><br>
+      <strong>Motorix / TecnoAuto</strong><br>
+      Workshop SaaS with branch scoping, role-based access and documented security checks.<br>
+      <sub>Angular 21 · NestJS 11 · PostgreSQL · TypeORM</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="showcases/fitba/README.md"><img src="assets/featured-fitba.svg" alt="FITBA / GYMORA" width="320" height="124"></a><br>
+      <strong>FITBA / GYMORA</strong><br>
+      Web administration and native mobile fitness apps with Supabase, RLS-aware design and consent flows.<br>
+      <sub>Next.js 16 · Expo 54 · React Native · Supabase</sub>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="showcases/legaltech/README.md"><img src="assets/featured-legaltech.svg" alt="Legal Workflow Automation" width="320" height="124"></a><br>
+      <strong>Legal Workflow Automation</strong><br>
+      Legal document workflows and OCR/PDF tooling. AI capabilities are described as a prototype.<br>
+      <sub>React · Express · MongoDB · OCR/PDF</sub>
+    </td>
+  </tr>
+</table>
 
 <a name="sap--enterprise-systems"></a>
 
@@ -180,30 +203,51 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 
 `SAP IS-U` `Utilities` `Work Management` `SAP MM` `ABAP` `ABAP Cloud training` `S/4HANA training` `Debugging` `TypeScript` `Regulated Systems`
 
-## Core stack
+## Core stack and technical resources
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img alt="SAP Enterprise" src="https://img.shields.io/badge/SAP%20Enterprise-005A91?style=for-the-badge"><br>
+      IS-U / Utilities · Work Management · MM · Diagnostics · CRM/SD context<br>
+      <a href="showcases/sap-engineering-evidence/README.md">SAP engineering case studies →</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img alt="Frontend" src="https://img.shields.io/badge/Frontend-074C87?style=for-the-badge"><br>
+      Angular · React · TypeScript · JavaScript · Next.js · Tailwind CSS<br>
+      <a href="https://github.com/JavierQuinan/Listas">Angular application →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img alt="Backend &amp; Data" src="https://img.shields.io/badge/Backend%20%26%20Data-07507A?style=for-the-badge"><br>
+      NestJS · Node.js · Express · REST · JWT · WebSockets · PostgreSQL · Supabase · TypeORM · MySQL · MongoDB<br>
+      <a href="showcases/motorix/README.md">Motorix backend architecture →</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img alt="Mobile" src="https://img.shields.io/badge/Mobile-074C87?style=for-the-badge"><br>
+      Kotlin · Native Android · React Native · Expo · Ionic · Firebase<br>
+      <a href="showcases/fitba/README.md">FITBA web and mobile architecture →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img alt="Architecture &amp; Delivery" src="https://img.shields.io/badge/Architecture%20%26%20Delivery-07507A?style=for-the-badge"><br>
+      Multi-tenant SaaS · RBAC · Workers · Event-driven workflows · Redis · BullMQ · Docker · nginx · S3/MinIO<br>
+      <a href="showcases/kovi/README.md">KOVI architecture →</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img alt="Quality &amp; Security" src="https://img.shields.io/badge/Quality%20%26%20Security-005A91?style=for-the-badge"><br>
+      Playwright · Jest · Supertest · GitHub Actions · Linting · Privacy · Traceability · Digital evidence awareness<br>
+      <a href="https://portfolio-five-gilt-51.vercel.app/seguridad">Security controls and regression evidence →</a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>View technologies by capability</summary>
+<summary><strong>SAP training and credentials</strong> · course records and hands-on practice</summary>
 
-| Area | Technologies / capabilities |
-|---|---|
-| Enterprise SAP | SAP IS-U / Utilities · Work Management · SAP MM · technical diagnostics · supporting CRM/SD functional context |
-| SAP training / modern track | S/4HANA MM/PP/SD/FI/PM training · ABAP · ABAP Cloud hands-on · DDIC · abapGit · ATC · ABAP Cleaner · Clean Core/RAP documentation-grounded study |
-| Frontend | Angular · React · TypeScript · JavaScript · Next.js · Tailwind CSS |
-| Backend | NestJS · Node.js · Express · REST APIs · JWT · WebSockets |
-| Data | PostgreSQL · Supabase · TypeORM · MySQL · MongoDB |
-| Mobile | **Kotlin · Native Android** · React Native · Expo · Ionic · Firebase |
-| Architecture | Multi-tenant SaaS · RBAC · background workers · event-driven workflows |
-| Async / Infrastructure | Redis · BullMQ · Docker · nginx · S3/MinIO-compatible storage |
-| Quality | Playwright · Jest · Supertest · GitHub Actions · linting · automated validation |
-| Regulated technology | Privacy-aware design · traceability · digital evidence awareness · compliance-sensitive rules |
-
-</details>
-
-## Training & Credentials
-
-<details>
-<summary>View credential records</summary>
+S/4HANA MM/PP/SD/FI/PM training · ABAP Cloud hands-on · DDIC · abapGit · ATC · ABAP Cleaner · Clean Core and RAP study.
 
 - [General credentials index](docs/CREDENTIALS.md) — SAP training, Odoo and other relevant technical credentials.
 - [SAP training & credentials](showcases/sap-engineering-evidence/00-profile/TRAINING_AND_CREDENTIALS.md) — S/4HANA module record, ABAP Cloud track and claim boundaries.
@@ -211,10 +255,8 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 
 </details>
 
-## Engineering principles
-
 <details>
-<summary>View engineering principles</summary>
+<summary><strong>Engineering principles</strong> · how I review, verify and document changes</summary>
 
 - Evidence before claims
 - Security-conscious and least-privilege design
@@ -224,12 +266,12 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 - Documentation that explains architecture, trade-offs and actual current status
 - Training, hands-on practice, non-live examples and productive experience are never silently conflated
 
+[Example: regression evidence and CI in Motorix](https://portfolio-five-gilt-51.vercel.app/seguridad) · [Example: Marketplace delivery walkthrough](https://github.com/JavierQuinan/ai-dev-team-marketplace/blob/main/docs/showcase/end-to-end-workflow.md)
+
 </details>
 
-## Public evidence index
-
 <details>
-<summary>Browse the complete evidence index</summary>
+<summary><strong>Public evidence index</strong> · architecture, code and project documentation</summary>
 
 1. [KOVI SaaS Showcase](showcases/kovi/README.md)
 2. [Motorix ERP / SaaS Showcase](showcases/motorix/README.md)
