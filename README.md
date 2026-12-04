@@ -2,13 +2,23 @@
 
 [![Francisco Quinteros — Full Stack, Consultor SAP, Ciberseguridad e IA](assets/quinan-profile.svg?v=3)](https://portfolio-five-gilt-51.vercel.app/)
 
-**Software Engineer & Lawyer · SAP Consultant | Full Stack · Cybersecurity · AI**
+<p align="center"><strong>Software Engineer &amp; Lawyer · SAP Consultant | Full Stack · Cybersecurity · AI</strong></p>
 
 I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. My work includes authentication hardening, tenant isolation and regression testing. My SAP work focuses on IS-U, Work Management and MM. I also build AI-assisted engineering tooling through AI Dev Team Marketplace. My legal background informs how I design software for regulated workflows.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-132238?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-five-gilt-51.vercel.app/) [![Application Security](https://img.shields.io/badge/Application%20Security-006A64?style=for-the-badge)](https://portfolio-five-gilt-51.vercel.app/seguridad) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-quinteros-583132152) [![Email](https://img.shields.io/badge/Email-9B392F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:javierquiandra@gmail.com) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-3B4B67?style=for-the-badge)](#español)
+<p align="center">
+  <a href="https://portfolio-five-gilt-51.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-081B32?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://portfolio-five-gilt-51.vercel.app/seguridad"><img alt="Application Security" src="https://img.shields.io/badge/Application%20Security-07507A?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/francisco-quinteros-583132152"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-074C87?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:javierquiandra@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-112C49?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="#español"><img alt="Español" src="https://img.shields.io/badge/Espa%C3%B1ol-10253C?style=for-the-badge"></a>
+</p>
 
-[![Security case studies](https://img.shields.io/badge/Security%20Case%20Studies-006A64?style=for-the-badge)](#selected-evidence) [![Open-source contributions](https://img.shields.io/badge/Open%20Source-24292F?style=for-the-badge&logo=github&logoColor=white)](#open-source-collaboration) [![SAP evidence](https://img.shields.io/badge/SAP%20Evidence-005A91?style=for-the-badge&logo=sap&logoColor=white)](#sap--enterprise-systems)
+<p align="center">
+  <a href="#selected-evidence"><img alt="Security case studies" src="https://img.shields.io/badge/Security%20Case%20Studies-07507A?style=for-the-badge"></a>
+  <a href="#open-source-collaboration"><img alt="Open-source contributions" src="https://img.shields.io/badge/Open%20Source-081B32?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="#sap--enterprise-systems"><img alt="SAP evidence" src="https://img.shields.io/badge/SAP%20Evidence-074C87?style=for-the-badge&amp;logo=sap&amp;logoColor=white"></a>
+</p>
 
 ## Selected evidence
 
