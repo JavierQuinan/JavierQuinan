@@ -22,9 +22,9 @@ I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. 
 
 ## Featured work
 
-| [![Motorix — Application Security](assets/featured-motorix.svg)](https://portfolio-five-gilt-51.vercel.app/seguridad) | [![KOVI — Enterprise SaaS](assets/featured-kovi.svg)](showcases/kovi/README.md) | [![AI Dev Team Marketplace](assets/featured-marketplace.svg)](https://github.com/JavierQuinan/ai-dev-team-marketplace) |
+| [![Motorix — NestJS, Angular and PostgreSQL](assets/featured-motorix.svg?v=2)](showcases/motorix/README.md) | [![KOVI — Enterprise SaaS](assets/featured-kovi.svg)](showcases/kovi/README.md) | [![AI Dev Team Marketplace](assets/featured-marketplace.svg)](https://github.com/JavierQuinan/ai-dev-team-marketplace) |
 | :--- | :--- | :--- |
-| **Hardened authentication and HTTP inputs.** Removed sensitive password-reset material from logs and centralized the multipart policy. The case studies document the regression suites and CI evidence. | **Built an electronic invoicing SaaS.** The case study covers tenant isolation, asynchronous processing and SRI-oriented workflows, with architecture and validation notes. | **Built reusable AI-assisted engineering workflows.** Specialized roles use repository evidence to plan changes, review implementation and report validation. |
+| **Workshop SaaS built with NestJS 11.** The backend uses NestJS, TypeORM and PostgreSQL, with an Angular 21 frontend. [Security cases](https://portfolio-five-gilt-51.vercel.app/seguridad) document password-reset log redaction, multipart validation and regression tests. | **Built an electronic invoicing SaaS.** The case study covers tenant isolation, asynchronous processing and SRI-oriented workflows, with architecture and validation notes. | **Built reusable AI-assisted engineering workflows.** Specialized roles use repository evidence to plan changes, review implementation and report validation. |
 
 <details>
 <summary><strong>Marketplace demo · from request to release review</strong></summary>
