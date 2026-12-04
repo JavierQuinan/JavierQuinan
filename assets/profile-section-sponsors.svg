@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 112" role="img" aria-labelledby="title description">
+  <title id="title">Fund open-source engineering</title>
+  <desc id="description">Sponsored development · Security · Maintenance</desc>
+  <style>
+    .signal { animation: pulse 2s ease-in-out 3 }
+    @keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: .32 } }
+    @media (prefers-reduced-motion: reduce) { .signal { animation: none } }
+  </style>
+  <rect x="1" y="1" width="838" height="110" rx="16" fill="#0c1b30" stroke="#214568" stroke-width="2"/>
+  <rect class="signal" x="27" y="27" width="5" height="57" rx="2.5" fill="#8bbdff"/>
+  <text x="50" y="51" fill="#f2f7ff" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Fund open-source engineering</text>
+  <text x="51" y="83" fill="#8bbdff" font-family="ui-monospace, Consolas, monospace" font-size="19">Sponsored development · Security · Maintenance</text>
+</svg>
