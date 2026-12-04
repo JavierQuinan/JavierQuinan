@@ -222,13 +222,14 @@ Mi criterio para estas colaboraciones es el mismo que aplico en proyectos propio
 
 ---
 
-<div align="center">
+<p align="center"><strong>Open to international remote roles in Software Engineering, Application Security and SAP.</strong></p>
 
-**Open to international remote opportunities across enterprise technology, SAP and software engineering.**
-
-[Portfolio](https://portfolio-five-gilt-51.vercel.app) · [LinkedIn](https://www.linkedin.com/in/francisco-quinteros-583132152) · [GitHub](https://github.com/JavierQuinan)
-
-</div>
+<p align="center">
+  <a href="https://portfolio-five-gilt-51.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-081B32?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://portfolio-five-gilt-51.vercel.app/seguridad"><img alt="Security case studies" src="https://img.shields.io/badge/Security%20Case%20Studies-07507A?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/francisco-quinteros-583132152"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-074C87?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:javierquiandra@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-112C49?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+</p>
 
 
 ## Open-source sponsorship and funded engineering
@@ -236,3 +237,7 @@ Mi criterio para estas colaboraciones es el mismo que aplico en proyectos propio
 Support my independent open-source work through [GitHub Sponsors](https://github.com/sponsors/JavierQuinan). Current public initiatives include [AI Dev Team Marketplace](https://github.com/JavierQuinan/ai-dev-team-marketplace), [AI Dev Team Core](https://github.com/JavierQuinan/ai-dev-team-core) and [ERP Sentinel](https://github.com/JavierQuinan/erp-sentinel).
 
 I welcome funded development, security improvements and repository maintenance through asynchronous written collaboration. Dedicated services require a separate written agreement.
+
+<p align="center">
+  <a href="https://github.com/sponsors/JavierQuinan"><img alt="GitHub Sponsors" src="https://img.shields.io/badge/GitHub%20Sponsors-074C87?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white"></a>
+</p>
