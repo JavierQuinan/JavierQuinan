@@ -1,10 +1,14 @@
 # Francisco Quinteros
 
+[![Francisco Quinteros — Full Stack, Application Security and SAP](assets/quinan-profile.svg)](https://portfolio-five-gilt-51.vercel.app/)
+
 **Software Engineer & Lawyer | Full Stack · Application Security · SAP**
 
 I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. My work includes authentication hardening, tenant isolation and regression testing. My legal background informs how I design software for regulated workflows.
 
 [Portfolio](https://portfolio-five-gilt-51.vercel.app/) · [Application Security](https://portfolio-five-gilt-51.vercel.app/seguridad) · [LinkedIn](https://www.linkedin.com/in/francisco-quinteros-583132152) · [Email](mailto:javierquiandra@gmail.com) · [Español](#español)
+
+[Security case studies](#selected-evidence) · [Open-source contributions](#open-source-collaboration) · [SAP evidence](#sap--enterprise-systems)
 
 ## Selected evidence
 
@@ -144,6 +148,9 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 
 ## Core stack
 
+<details>
+<summary>View technologies by capability</summary>
+
 | Area | Technologies / capabilities |
 |---|---|
 | Enterprise SAP | SAP IS-U / Utilities · Work Management · SAP MM · technical diagnostics · supporting CRM/SD functional context |
@@ -156,6 +163,8 @@ ECC ABAP artifacts are reviewable source/static evidence, not corporate runtime 
 | Async / Infrastructure | Redis · BullMQ · Docker · nginx · S3/MinIO-compatible storage |
 | Quality | Playwright · Jest · Supertest · GitHub Actions · linting · automated validation |
 | Regulated technology | Privacy-aware design · traceability · digital evidence awareness · compliance-sensitive rules |
+
+</details>
 
 ## Training & Credentials
 
