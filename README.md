@@ -117,25 +117,13 @@ Repository classification, public-security rules and the audited pin recommendat
 
 ## Sanitized private-product case studies
 
-### [KOVI — Electronic Invoicing Platform](showcases/kovi/README.md)
-Private SaaS product focused on Ecuadorian electronic invoicing workflows, asynchronous processing and SRI-oriented integrations. The public case study documents architecture, tenant isolation, certificate handling, fiscal validation and recorded quality evidence without publishing commercial source code or fiscal secrets.
+| [![KOVI — Electronic Invoicing Platform](assets/featured-kovi.svg)](showcases/kovi/README.md) | [![Motorix / TecnoAuto — Workshop Management SaaS](assets/featured-motorix.svg?v=2)](showcases/motorix/README.md) |
+| :--- | :--- |
+| **[KOVI — Electronic Invoicing Platform](showcases/kovi/README.md)**<br>Private SaaS product focused on Ecuadorian electronic invoicing workflows, asynchronous processing and SRI-oriented integrations. The public case study documents architecture, tenant isolation, certificate handling, fiscal validation and recorded quality evidence without publishing commercial source code or fiscal secrets.<br><br>`Angular` `NestJS` `PostgreSQL` `Redis` `BullMQ` `SOAP` `XML/XSD` `AES-256-GCM` `Multi-tenant SaaS` | **[Motorix / TecnoAuto — Workshop Management SaaS](showcases/motorix/README.md)**<br>Private automotive SaaS/ERP. The public case study documents Angular/NestJS architecture, tenant and branch boundaries, granular RBAC, SaaS entitlements, asynchronous workloads, migrations and security-audit maturity.<br><br>`Angular 21` `NestJS 11` `TypeORM` `PostgreSQL` `BullMQ` `Redis` `Multi-tenant SaaS` `RBAC` |
 
-`Angular` `NestJS` `PostgreSQL` `Redis` `BullMQ` `SOAP` `XML/XSD` `AES-256-GCM` `Multi-tenant SaaS`
-
-### [Motorix / TecnoAuto — Workshop Management SaaS](showcases/motorix/README.md)
-Private automotive SaaS/ERP. The public case study documents Angular/NestJS architecture, tenant and branch boundaries, granular RBAC, SaaS entitlements, asynchronous workloads, migrations and security-audit maturity.
-
-`Angular 21` `NestJS 11` `TypeORM` `PostgreSQL` `BullMQ` `Redis` `Multi-tenant SaaS` `RBAC`
-
-### [FITBA / GYMORA — Web + Mobile Fitness Platform](showcases/fitba/README.md)
-Private fitness ecosystem with a Next.js administrative surface and a native Expo/React Native client. The public case study documents the shared Supabase architecture, RLS-aware design, GPS/mobile capabilities and consent/compliance workflows without exposing member or health data.
-
-`Next.js 16` `React 19` `Expo 54` `React Native 0.81` `Supabase` `PostgreSQL` `RLS` `Mobile`
-
-### [Legal Workflow Automation Platform](showcases/legaltech/README.md)
-Private legal-workflow software project. The public case study documents React/Express/MongoDB architecture, legal domain routes, document-processing tooling and the current AI layer with a strict distinction between implemented workflow software and simulated/prototype AI capabilities. It is presented as a project at the intersection of software and law, not as a claim of a separate LegalTech specialization.
-
-`React` `Express` `MongoDB` `Documents` `OCR/PDF tooling` `AI prototype` `Security hardening`
+| [![FITBA / GYMORA — Web + Mobile Fitness Platform](assets/featured-fitba.svg)](showcases/fitba/README.md) | [![Legal Workflow Automation Platform](assets/featured-legaltech.svg)](showcases/legaltech/README.md) |
+| :--- | :--- |
+| **[FITBA / GYMORA — Web + Mobile Fitness Platform](showcases/fitba/README.md)**<br>Private fitness ecosystem with a Next.js administrative surface and a native Expo/React Native client. The public case study documents the shared Supabase architecture, RLS-aware design, GPS/mobile capabilities and consent/compliance workflows without exposing member or health data.<br><br>`Next.js 16` `React 19` `Expo 54` `React Native 0.81` `Supabase` `PostgreSQL` `RLS` `Mobile` | **[Legal Workflow Automation Platform](showcases/legaltech/README.md)**<br>Private legal-workflow software project. The public case study documents React/Express/MongoDB architecture, legal domain routes, document-processing tooling and the current AI layer with a strict distinction between implemented workflow software and simulated/prototype AI capabilities. It is presented as a project at the intersection of software and law, not as a claim of a separate LegalTech specialization.<br><br>`React` `Express` `MongoDB` `Documents` `OCR/PDF tooling` `AI prototype` `Security hardening` |
 
 ## SAP & enterprise systems
 
