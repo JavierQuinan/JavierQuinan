@@ -1,14 +1,14 @@
 <h1 align="center">Francisco Quinteros</h1>
 
-[![Francisco Quinteros — Full Stack, Consultor SAP, Ciberseguridad e IA](assets/quinan-profile.svg?v=2)](https://portfolio-five-gilt-51.vercel.app/)
+[![Francisco Quinteros — Full Stack, Consultor SAP, Ciberseguridad e IA](assets/quinan-profile.svg?v=3)](https://portfolio-five-gilt-51.vercel.app/)
 
 **Software Engineer & Lawyer · SAP Consultant | Full Stack · Cybersecurity · AI**
 
 I build enterprise SaaS with TypeScript, NestJS, Angular, React and PostgreSQL. My work includes authentication hardening, tenant isolation and regression testing. My SAP work focuses on IS-U, Work Management and MM. I also build AI-assisted engineering tooling through AI Dev Team Marketplace. My legal background informs how I design software for regulated workflows.
 
-[Portfolio](https://portfolio-five-gilt-51.vercel.app/) · [Application Security](https://portfolio-five-gilt-51.vercel.app/seguridad) · [LinkedIn](https://www.linkedin.com/in/francisco-quinteros-583132152) · [Email](mailto:javierquiandra@gmail.com) · [Español](#español)
+[![Portfolio](https://img.shields.io/badge/Portfolio-132238?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-five-gilt-51.vercel.app/) [![Application Security](https://img.shields.io/badge/Application%20Security-006A64?style=for-the-badge)](https://portfolio-five-gilt-51.vercel.app/seguridad) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francisco-quinteros-583132152) [![Email](https://img.shields.io/badge/Email-9B392F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:javierquiandra@gmail.com) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-3B4B67?style=for-the-badge)](#español)
 
-[Security case studies](#selected-evidence) · [Open-source contributions](#open-source-collaboration) · [SAP evidence](#sap--enterprise-systems)
+[![Security case studies](https://img.shields.io/badge/Security%20Case%20Studies-006A64?style=for-the-badge)](#selected-evidence) [![Open-source contributions](https://img.shields.io/badge/Open%20Source-24292F?style=for-the-badge&logo=github&logoColor=white)](#open-source-collaboration) [![SAP evidence](https://img.shields.io/badge/SAP%20Evidence-005A91?style=for-the-badge&logo=sap&logoColor=white)](#sap--enterprise-systems)
 
 ## Selected evidence
 
