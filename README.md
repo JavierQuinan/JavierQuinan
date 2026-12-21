@@ -1,10 +1,7 @@
 [![Francisco Quinteros](assets/quinan-profile.svg?v=3)](https://portfolio-five-gilt-51.vercel.app/)
 
 <p align="center">
-<strong>Software Engineer · SAP Consultant · Lawyer</strong>
-</p>
-
-<p align="center">
+<strong>Software Engineer · SAP Consultant · Lawyer</strong><br>
 Application Security · AI Security · Enterprise Systems
 </p>
 
@@ -21,25 +18,25 @@ I combine enterprise SAP experience, full-stack engineering and legal training t
 
 | Area | Scope |
 |---|---|
-| SAP consulting | IS-U, Work Management, MM, troubleshooting, configuration support and QA |
-| Software engineering | Business applications, APIs, multi-tenant architecture and automated testing |
-| Application security | Code review, authentication, authorization and tenant isolation |
-| Technology law | Privacy, regulatory requirements and digital evidence |
+| **SAP consulting** | IS-U, Work Management, MM, troubleshooting, configuration support and QA |
+| **Software engineering** | Business applications, APIs, multi-tenant architecture and automated testing |
+| **Application security** | Code review, authentication, authorization and tenant isolation |
+| **Technology law** | Privacy, regulatory requirements and digital evidence |
 
-## Open-source contributions
+<a id="open-source-contributions"></a>
 
-[![Open-source collaboration](assets/profile-section-open-source.svg)](https://portfolio-five-gilt-51.vercel.app/open-source)
+## [![Open-source contributions](assets/profile-section-open-source.svg)](https://portfolio-five-gilt-51.vercel.app/open-source)
 
 | Project | Contribution |
 |---|---|
-| OWASP Agent Memory Guard | [#124 — Trust-aware memory decay and regression coverage](https://github.com/OWASP/www-project-agent-memory-guard/pull/124) |
-| OpsiMate | [#933 — Shared role enum consolidation](https://github.com/OpsiMate/OpsiMate/pull/933) |
-| avoid-ai-writing | [#180 — Preprocessing boundary fix](https://github.com/conorbronsdon/avoid-ai-writing/pull/180) |
-| avoid-ai-writing | [#159 — npm integration documentation](https://github.com/conorbronsdon/avoid-ai-writing/pull/159) |
+| **OWASP Agent Memory Guard** | [#124 — Trust-aware memory decay and regression coverage](https://github.com/OWASP/www-project-agent-memory-guard/pull/124) |
+| **OpsiMate** | [#933 — Shared role enum consolidation](https://github.com/OpsiMate/OpsiMate/pull/933) |
+| **avoid-ai-writing** | [#180 — Preprocessing boundary fix](https://github.com/conorbronsdon/avoid-ai-writing/pull/180) |
+| **avoid-ai-writing** | [#159 — npm integration documentation](https://github.com/conorbronsdon/avoid-ai-writing/pull/159) |
 
-## Selected engineering work
+<a id="selected-engineering-work"></a>
 
-[![Selected engineering work](assets/profile-section-engineering.svg)](https://portfolio-five-gilt-51.vercel.app/#trabajo)
+## [![Selected engineering work](assets/profile-section-engineering.svg)](https://portfolio-five-gilt-51.vercel.app/#trabajo)
 
 | Project | Scope and status |
 |---|---|
@@ -49,14 +46,16 @@ I combine enterprise SAP experience, full-stack engineering and legal training t
 | [<img src="assets/featured-fitba.svg" width="320" alt="FITBA / GYMORA">](showcases/fitba/README.md) | Web and mobile fitness project |
 | [<img src="assets/featured-legaltech.svg" width="320" alt="Legal Workflow Automation">](showcases/legaltech/README.md) | Document workflows and AI prototype |
 
-[Application security case studies](https://portfolio-five-gilt-51.vercel.app/seguridad) · [SAP engineering evidence](showcases/sap-engineering-evidence/README.md) · [Public portfolio audit](docs/PUBLIC_PORTFOLIO_AUDIT_2026-09.md)
+<p align="center">
+  <a href="https://portfolio-five-gilt-51.vercel.app/seguridad">Application security case studies</a> · <a href="showcases/sap-engineering-evidence/README.md">SAP engineering evidence</a> · <a href="docs/PUBLIC_PORTFOLIO_AUDIT_2026-09.md">Public portfolio audit</a>
+</p>
 
 ## Experience and education
 
 [![SAP & enterprise systems](assets/profile-section-sap.svg)](showcases/sap-engineering-evidence/README.md)
 
-- Enterprise SAP: IS-U / Utilities, Work Management and MM; CRM/SD as supporting functional context.
-- Software engineering: TypeScript, Angular, React, NestJS, PostgreSQL, automated testing and CI.
+- **Enterprise SAP:** IS-U / Utilities, Work Management and MM; CRM/SD as supporting functional context.
+- **Software engineering:** TypeScript, Angular, React, NestJS, PostgreSQL, automated testing and CI.
 - Degrees in Software Engineering and Law; Master's in Cybersecurity in progress.
 - SAP S/4HANA training (240 hours) and ABAP Cloud training (200 hours), distinct from productive project experience.
 - [Credentials](docs/CREDENTIALS.md) · [SAP training evidence](showcases/sap-engineering-evidence/00-profile/TRAINING_AND_CREDENTIALS.md).
